@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 
 export default function Header() {
-    console.log("A triangle tattoo on the arm is a multifaceted geometric symbol, most often meaning the trinity (soul-mind-body, past-present-future).");
+    console.log("node_modules/zod-validation-error/hexlet (-lock.json)");
     
     return (
         <header className="header">
